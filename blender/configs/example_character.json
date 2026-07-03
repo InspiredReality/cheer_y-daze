@@ -1,0 +1,14 @@
+{
+  "character_blend": "blender/assets/characters/hero.blend",
+  "animation": "idle_loop",
+  "scene": {
+    "lighting": "studio_3point",
+    "camera": "front_medium"
+  },
+  "render_stills": true,
+  "render_output_dir": "blender/exports/renders",
+  "render_name": "hero_idle",
+  "export_glb": true,
+  "export_output_dir": "blender/exports",
+  "export_name": "hero"
+}

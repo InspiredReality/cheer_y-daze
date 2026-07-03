@@ -1,0 +1,28 @@
+{
+  "checkpoints": [
+    {
+      "name": "sdxl_cartoon_base.safetensors",
+      "url": "REPLACE_WITH_CIVITAI_OR_HF_URL",
+      "target_dir": "models/checkpoints"
+    }
+  ],
+  "controlnet": [
+    {
+      "name": "controlnet_lineart_sdxl.safetensors",
+      "url": "REPLACE_WITH_URL",
+      "target_dir": "models/controlnet"
+    }
+  ],
+  "ipadapter": [
+    {
+      "name": "ip-adapter_sdxl.bin",
+      "url": "REPLACE_WITH_URL",
+      "target_dir": "models/ipadapter"
+    },
+    {
+      "name": "clip_vision_sdxl.safetensors",
+      "url": "REPLACE_WITH_URL",
+      "target_dir": "models/clip_vision"
+    }
+  ]
+}
